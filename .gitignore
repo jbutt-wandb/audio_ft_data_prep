@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+split_long_audio.ipynb
+
+audio/clips/
+audio/input/*wav
+audio/train_raw.jsonl
+audio/train_with_codes.jsonl
